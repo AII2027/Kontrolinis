@@ -1,0 +1,19 @@
+Create a program that:
+Uses Streamlit to serve a web page to the user.
+Uses Ollama (gemma3:4b) to chat with the user. 
+
+Allows a user to indicate their age as a numerical input.
+Allows a user to indicate their known health issues.
+Allows a user to indicate how much time they can dedicate to exercise per week. 
+Displays a "My Goal" field that allows a user to choose from two options:
+    Option 1: Lose weigth
+    Option 2: Gain musles
+Once all the required fields are filled in, the program displays a recommended 
+week-long exercise plan that a user must repeat on the weekly basis.
+
+Strictly start the plan with text [Hi! This is "UAB Sveikata".]
+Strictly end the plan with text [Please note: 
+This is an AI-generated recommendation that should not be treated as an opinion offered by a professional doctor. ]
+
+
+Use the latest bootstrap for html and css styling.
